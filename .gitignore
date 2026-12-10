@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+/package.json
+/package-lock.json
+
+# Python virtual environment, cache, and PyInstaller artifacts
+backend/.venv/
+backend/__pycache__/
+*.pyc
+backend/build/
+backend/dist/
+backend/*.spec
+backend/package-lock.json
+
+# Tauri compiled sidecar binaries
+app/src-tauri/binaries/bim-engine-*
+app/src-tauri/binaries/*.exe
+
+# Temporary / unintended scaffold folder
+New folder/

@@ -1,0 +1,10 @@
+{
+  "identifier": "default",
+  "description": "Default permissions for BIM Component Builder",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "shell:allow-execute",
+    "shell:allow-spawn"
+  ]
+}
